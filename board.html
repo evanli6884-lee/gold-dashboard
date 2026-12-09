@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>金澜 · 黄金数据看板</title>
+<style>
+*{box-sizing:border-box}
+body{width:1080px;margin:0 auto;background:#0d1117;color:#e9edf2;
+ font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding:28px 34px 34px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #d8a94b;padding-bottom:14px}
+.brand{font-size:30px;font-weight:700;letter-spacing:1px}
+.brand small{font-size:13px;font-weight:400;color:#8b95a4;letter-spacing:2px;margin-left:12px}
+.stamp{text-align:right;font-size:12px;color:#9aa5b4;line-height:1.7}
+.hero{margin:22px 0 18px;padding:20px 24px;background:linear-gradient(90deg,#1c2430,#151b24);
+ border-left:5px solid #d8a94b}
+.hero .t{font-size:15px;color:#d8a94b;letter-spacing:3px}
+.hero .s{font-size:27px;font-weight:700;line-height:1.5;margin-top:7px}
+.hero .c{font-size:12px;color:#93a0b0;margin-top:8px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.kpi{background:#161d27;border:1px solid #27313f;border-radius:4px;padding:14px 15px}
+.kl{font-size:13px;color:#9aa5b4}.kv{font-size:30px;font-weight:700;margin:7px 0 2px;color:#f2c66d}
+.kv span{font-size:12px;font-weight:400;color:#9aa5b4;margin-left:5px}
+.kc{font-size:15px;color:#f0605c}.kf{font-size:10px;color:#778392;margin-top:9px;line-height:1.5}
+h2{font-size:18px;margin:24px 0 10px;padding-left:10px;border-left:4px solid #d8a94b}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{background:#1b2330;color:#9aa5b4;text-align:left;padding:9px 10px;font-weight:500}
+td{padding:9px 10px;border-bottom:1px solid #232c38}
+tr:nth-child(even) td{background:#121822}
+td:nth-child(3){color:#f2c66d;font-weight:600}
+td:nth-child(4){color:#f0605c}
+td:nth-child(5),td:nth-child(6){font-size:11px;color:#8995a5}
+.mods{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mod{background:#161d27;border:1px solid #27313f;padding:14px 17px}
+.mod h3{margin:0 0 8px;font-size:16px;color:#d8a94b}
+.mod p{margin:5px 0;font-size:13px;color:#c6cfda;line-height:1.6}
+ul{margin:0;padding-left:20px}li{font-size:13px;line-height:1.9;color:#c6cfda}
+.foot{margin-top:26px;border-top:1px solid #27313f;padding-top:14px;font-size:11px;color:#8490a0;line-height:1.8}
+.foot b{color:#d8a94b}
+.disclaimer{margin-top:12px;padding:10px 14px;background:#1b1515;border-left:3px solid #b04444;color:#d8b3b3;font-size:12px}
+</style></head><body>
+<div class="head">
+  <div class="brand">金澜 · 黄金数据看板<small>GOLD DATA BOARD</small></div>
+  <div class="stamp">数据日 2026-12-08（北京时间）<br>生成 2026-12-08T19:46:44+08:00 · 研究用途</div>
+</div>
+<div class="hero"><div class="t">本 期 读 数</div>
+  <div class="s">沪金单日 +0.69%，COMEX 净多仍处 9.6% 分位</div>
+  <div class="c">截点 2026-12-08T19:15:00+08:00 · 每个数字均标注来源与截止日</div>
+</div>
+<div class="kpis"><div class="kpi"><div class="kl">沪金主力收盘</div><div class="kv">814.68<span>元/克</span></div><div class="kc">+0.69%</div><div class="kf">2026-12-08 · Tushare fut_daily</div></div><div class="kpi"><div class="kl">COMEX 管理基金净多</div><div class="kv">92,294<span>手</span></div><div class="kc">分位 9.6%</div><div class="kf">2026-12-01 · CFTC Disaggregated Futures Only</div></div><div class="kpi"><div class="kl">SPDR 黄金持仓</div><div class="kv">1,034.43<span>吨</span></div><div class="kc">环比 +0.00</div><div class="kf">2026-12-07 · SPDR Gold Shares 历史档案</div></div><div class="kpi"><div class="kl">中国黄金储备</div><div class="kv">7,894<span>万金衡盎司</span></div><div class="kc">连增 25 个月</div><div class="kf">2026-11 · 国家外汇管理局官方储备表</div></div></div>
+<h2>指标一览 · 前值 / 本期 / 数据截止</h2>
+<table><thead><tr><th>指标</th><th>前值</th><th>本期</th><th>变化</th><th>截止</th><th>来源</th></tr></thead>
+<tbody><tr><td>沪金 AU2702 收盘</td><td>809.12</td><td>814.68</td><td>+0.69%</td><td>2026-12-08</td><td>Tushare fut_daily</td></tr><tr><td>沪金主力持仓</td><td>160,566</td><td>163,568 手</td><td>+3,002</td><td>2026-12-08</td><td>Tushare fut_daily</td></tr><tr><td>COMEX 管理基金净多</td><td>101,411</td><td>92,294 手</td><td>-9,117</td><td>2026-12-01</td><td>CFTC 持仓报告</td></tr><tr><td>管理基金多头占比</td><td>85.1%</td><td>80.9%</td><td>-4.2pp</td><td>2026-12-01</td><td>CFTC 持仓报告</td></tr><tr><td>SPDR 黄金持仓</td><td>1,034.43</td><td>1,034.43 吨</td><td>+0.00</td><td>2026-12-07</td><td>SPDR 历史档案</td></tr><tr><td>美元指数 DXY</td><td>104.90</td><td>104.64</td><td>-0.26</td><td>2026-12-07</td><td>Yahoo Finance DX-Y.NYB</td></tr><tr><td>GVZ 黄金波动率</td><td>30.26%</td><td>30.28%</td><td>+0.02</td><td>2026-12-07</td><td>Cboe GVZ</td></tr><tr><td>美债 10Y 名义/实际</td><td>5.01% / 2.90%</td><td>5.01% / 2.89%</td><td>+0.00 / -0.01</td><td>2026-12-07</td><td>Tushare us_tycr / us_trycr</td></tr><tr><td>中国黄金储备</td><td>7,830</td><td>7,894 万盎司</td><td>+64</td><td>2026-11</td><td>外汇管理局</td></tr><tr><td>全球央行月净购</td><td>61 吨</td><td>40 吨</td><td>-21</td><td>2026-10</td><td>世界黄金协会</td></tr><tr><td>全球黄金 ETF 持仓</td><td>4,256.78</td><td>4,275.90 吨</td><td>+19.12</td><td>2026-10</td><td>世界黄金协会</td></tr><tr><td>摩根大通 2026Q4 金价</td><td>4,500</td><td>3,900 美元/盎司</td><td>-600</td><td>2026-12-03</td><td>摩根大通 / 智堡 118114</td></tr></tbody></table>
+<h2>四格模块</h2><div class="mods"><div class="mod"><h3>COMEX 持仓</h3><p>管理基金净多 92,294 手，处前 52 期 9.6% 分位</p><p>前 52 期仅 5 期低于本期</p><p>多头占比 80.9%，区间 79.0%–94.2%</p></div><div class="mod"><h3>全球黄金 ETF</h3><p>WGC：10月净增 19.12 吨至 4,275.90 吨</p><p>资金流 +2,672 百万美元，连续第四月流入</p><p>全球月末持仓再创新高，AUM 因金价下跌回落</p></div><div class="mod"><h3>央行购金</h3><p>中国 7,894 万盎司，约 2,455 吨</p><p>环比 +64 万盎司（约 19.91 吨）</p><p>全球已披露累计 228 吨（截至 2026-09）</p></div><div class="mod"><h3>国内波动</h3><p>同合约 RV10 29.4% / RV20 30.9%</p><p>成交 289,861 手，持仓 163,568 手</p><p>主力为返回合约中持仓第一，挂牌覆盖未核对</p></div><div class="mod"><h3>机构目标</h3><p>摩根大通 2026Q4 由 4,500 下调至 3,900 美元/盎司</p><p>2027Q4 维持 4,500 美元/盎司</p><p>12月3日报告（智堡 118114）；目标非预测承诺</p></div><div class="mod"><h3>区域分化</h3><p>欧洲 +13.13 吨，亚洲 +9.85 吨</p><p>北美 -4.49 吨，其他 +0.64 吨</p><p>四区加总与 WGC 官方全球口径一致（19.13 vs 19.12，四舍五入）</p></div></div>
+<h2>下周盯什么</h2><ul><li>COMEX 净多若继续下破 89,752 手（前 52 期下沿），观察价格是否背离</li><li>GVZ 30.28% 能否维持；与 DXY 104.64、实际利率 2.89% 同步看</li><li>GLD 1,034 吨若出现连续净赎回，与央行月度购金方向分开读</li><li>摩根大通 2026Q4 目标 3,900 与 2027Q4 4,500 的落差，看后续报告是否继续下修</li></ul>
+<div class="foot"><b>口径与未核定项</b><ul><li>XAUUSD.FXCM 3,780.27 美元/盎司为供应商日期标记，纽约日切未核定，本版不作为收盘价发布。</li><li>期权 ATM IV 为 OpenVLab 拟合值，非盘口报价；同合约 RV 不等于连续主力 RV。</li><li>COMEX 持仓截至 2026-12-01，全球央行月报截至 2026-10，中国储备截至 2026-11，均非当日实时。</li><li>WGC 全球口径来自官方页面；区域分项来自标注 WGC 来源的衍生表，四区持仓与资金流加总与官方全球值逐位一致，官方 xlsx 需登录下载未逐格读取。</li><li>沪金日版为当日 19:15 截点实读，非盘中可成交报价；全链挂牌、同刻溢价、可成交 IV 尚未验收。</li></ul>
+<div class="disclaimer">本页为公开数据整理与研究用途，不构成任何投资建议或买卖依据。数据可能存在发布滞后与后续修订，引用请核对原始来源。</div>
+</div></body></html>
