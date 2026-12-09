@@ -1,16 +1,11 @@
 # 静态发布目录
 
-公开地址：https://evanli6884-lee.github.io/gold-dashboard/ （单页卡 `/board.html`）
-仓库：https://github.com/evanli6884-lee/gold-dashboard
-
 这里只放可公开的两个页面，不含脚本、凭据或原始归档。
 
 | 文件 | 内容 |
 |---|---|
-| `index.html` | **对外版**：一句话结论 + 12 张图表，约 31 KB，无内部版本/质量标签 |
-| `board.html` | 公众号单页卡，约 8 KB |
-
-对内完整版（10 页、6.8 MB、含质量告警与修订哈希）只留在 `~/investment-research/au_tracker/gold_dashboard.html`，不上传公开仓库。
+| `index.html` | 金澜 · 黄金市场观察台（完整交互看板，10 页，约 6.8 MB） |
+| `board.html` | 公众号可发布单页卡（1080px 宽，深色，含来源与免责声明） |
 
 ## 更新
 
